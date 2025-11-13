@@ -1,0 +1,11 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.3.5/schema.json",
+  "extends": ["ultracite/core", "ultracite/react"],
+  "formatter": {
+    "lineWidth": 150
+  },
+  "files": {
+    "ignoreUnknown": true,
+    "includes": ["**", "!**/routeTree.gen.ts"]
+  }
+}

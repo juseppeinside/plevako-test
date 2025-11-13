@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "./styles/fonts.css" layer(base);
+@import "./styles/typography.css";
+
+@theme {
+  --color-brand-deep-blue: #0c1bb1;
+  --color-2: #242429;
+  --color-4: #757685;
+  --color-divider: #e8ebf0;
+  --color-skeleton: #ebecf5;
+  --color-warn: #e12c2c;
+  --color-background-primary: #fefefe;
+  --color-gray-0: #f5f5fa;
+}

@@ -1,0 +1,13 @@
+{
+  "userInfo": {
+    "id": 1,
+    "subscriptionExpirationDate": "2025-12-31T23:59:59Z",
+    "myOrdersCount": 15,
+    "outgoingResponsesCount": 42,
+    "incomingOrdersCount": 28,
+    "unreadIncomingOrdersCount": 5,
+    "companyName": "Метрострой Инвест",
+    "fullName": "Стародубцев Иван Владимирович",
+    "warning": true
+  }
+}
